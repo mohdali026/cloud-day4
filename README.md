@@ -25,7 +25,7 @@
 
 ## Task 3: Keep the shop open
 - Plan I would choose for the shop (A, B, C or D), and why: plan A. Because it survives the common problems without paying for a second Region.
-- My drawing: https://github.com/mohdali026/cloud-day4/blob/main/day04-drawing.png
+- My drawing: day04-drawing.jpg
 ## Task 4: Region for Sai Stationery
 | Check | Mumbai | Hyderabad | Singapore | Ohio |
 |---|---|---|---|---|
