@@ -37,7 +37,7 @@
 
 - **Decision:** Mumbai (ap-south-1).
 - **Reason 1 (data):** Mumbai is located in India, so the shop's data can remain within India.
-- **Reason 2 (speed):**Mumbai is geographically closer to customers in Maharashtra and is expected to provide lower latency. My measured latency was 8.18 ms compared with Hyderabad at ___ ms.
+- **Reason 2 (speed):**Mumbai is geographically closer to customers in Maharashtra and is expected to provide lower latency. My measured latency was 0.200327 ms compared with Hyderabad at 0.194899 ms.
 - **Reason 3 (cost or services):** The small server costs $8.18 per month. Mumbai supports all three required services: EC2, RDS and S3.
 - **What we give up:** We cannot select cheaper Regions because the data must stay within India.
 - **I would change my mind if:** Hyderabad provides better speed or lower prices while satisfying all the requirements.
